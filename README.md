@@ -29,7 +29,9 @@ Backend
 🏗 Architecture Overview
 
 React Frontend  →  Express REST API  →  MongoDB
+
         ↑                |
+        
         └── JWT Auth ────┘
 
 - Frontend communicates with backend using REST APIs
@@ -76,6 +78,7 @@ Frontend
 >>npm run dev
 
 📦 Postman Collection
+
 All APIs were tested using Postman.
 Requests include JWT token in Authorization header for protected routes.
 
