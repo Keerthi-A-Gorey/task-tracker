@@ -28,11 +28,11 @@ Backend
 
 🏗 Architecture Overview
 
-React Frontend  →  Express REST API  →  MongoDB
+        React Frontend  →  Express REST API  →  MongoDB
 
-        ↑                |
-        
-        └── JWT Auth ────┘
+                ↑                |
+
+                └── JWT Auth ────┘
 
 - Frontend communicates with backend using REST APIs
 - JWT tokens are stored in localStorage and sent via Authorization headers
