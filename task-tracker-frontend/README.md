@@ -1,73 +1,78 @@
-# React + TypeScript + Vite
+🚀 Task Tracker — Full Stack Web Application
+A full-stack task management web application with JWT-based authentication and a protected user dashboard. Built as part of a Frontend Developer Intern assignment to demonstrate frontend-backend integration, authentication, and scalable architecture.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ Features
+- User authentication using JWT (Register & Login)
+- Protected dashboard routes
+- User profile fetched from backend
+- Create, update, delete tasks (CRUD)
+- Task status and priority management
+- Search and filter tasks
+- Real-time task progress tracking
+- Secure APIs with auth middleware
 
-Currently, two official plugins are available:
+🛠 Tech Stack
+Frontend
+1. React (Vite)
+2. TypeScript
+3. Tailwind CSS
+4. Axios
+5. React Router
+Backend
+1. Node.js
+2. Express.js
+3. MongoDB (Mongoose)
+4. JWT Authentication
+5. bcrypt for password hashing
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🏗 Architecture Overview
 
-## React Compiler
+React Frontend  →  Express REST API  →  MongoDB
+        ↑                |
+        └── JWT Auth ────┘
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Frontend communicates with backend using REST APIs
+- JWT tokens are stored in localStorage and sent via Authorization headers
+- Backend APIs are protected using authentication middleware
+- MongoDB stores user and task data
 
-## Expanding the ESLint configuration
+🔐 API Endpoints
+Auth
+- POST /auth/register — Register new user
+- POST /auth/login — Login user
+- GET /auth/profile — Get logged-in user profile
+Tasks (Protected)
+- GET /tasks — Fetch all tasks
+- POST /tasks — Create task
+- PUT /tasks/:id — Update task
+- DELETE /tasks/:id — Delete task
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+📈 Scalability Considerations
+- Stateless JWT-based authentication allows horizontal scaling
+- APIs can be containerized and deployed behind load balancers
+- MongoDB indexing can improve query performance
+- Redis can be added for caching frequently accessed data
+- Separate services can be created for auth and task management in production
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+⚙️ Setup Instructions
+Backend
+>>cd backend
+>>npm install
+>>npx nodemon server.js
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Create .env file:
+>>MONGO_URI=your_mongodb_connection_string
+>>JWT_SECRET=your_secret_key
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Frontend
+>>cd frontend
+>>npm install
+>npm run dev
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+📦 Postman Collection
+All APIs were tested using Postman.
+Requests include JWT token in Authorization header for protected routes.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+👩‍💻 Author
+Keerthi
+Frontend Developer Intern Applicant
