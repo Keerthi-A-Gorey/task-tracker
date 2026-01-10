@@ -82,6 +82,16 @@ Frontend
 All APIs were tested using Postman.
 Requests include JWT token in Authorization header for protected routes.
 
+📦 API Testing & Logs
+
+Postman collection and backend runtime logs are available in the `docs/` folder:
+
+- `docs/Task-Tracker-API.postman_collection.json`
+- `docs/backend-logs.txt`
+
+All protected APIs use JWT token via Authorization header.
+
+
 👩‍💻 Author
 Keerthi
 Frontend Developer Intern Applicant

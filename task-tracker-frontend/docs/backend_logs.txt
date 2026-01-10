@@ -1,0 +1,157 @@
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOneAndUpdate (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3486:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:24:16
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOneAndUpdate (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3486:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:24:16
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOneAndUpdate (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3486:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:24:16
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._findOneAndUpdate (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3486:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:24:16
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._deleteOne (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3208:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:34:3
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._deleteOne (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3208:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:34:3
+CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Task"
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._deleteOne (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3208:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:34:3
+[nodemon] restarting due to changes...
+[nodemon] starting `node server.js`
+[dotenv@17.2.3] injecting env (2) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server running on 5000
+MongoDB connected
+LOGIN BODY: { email: 'keerthi@test.com', password: '123456' }
+USER FOUND: {
+  _id: new ObjectId('69612a89e2e863036f3be207'),
+  email: 'keerthi@test.com',
+  password: '$2b$10$3Y3.b1t.ZHzE6nyVjerIku6kzDm.KxY6lKLZf7w8/AG9HqmhtL/fO',
+  __v: 0
+}
+[nodemon] restarting due to changes...
+[nodemon] starting `node server.js`
+[dotenv@17.2.3] injecting env (2) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Server running on 5000
+MongoDB connected
+[nodemon] restarting due to changes...
+[nodemon] starting `node server.js`
+[dotenv@17.2.3] injecting env (2) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Server running on 5000
+MongoDB connected
+
+ *  History restored 
+
+PS D:\task-tracker>
+PS D:\task-tracker> npx nodemon server.js                                                    
+Need to install the following packages:
+nodemon@3.1.11
+Ok to proceed? (y)
+npm error canceled
+npm error A complete log of this run can be found in: C:\Users\keert\AppData\Local\npm-cache\_logs\2026-01-10T05_12_09_972Z-debug-0.log
+PS D:\task-tracker> npx nodemon server.js
+Need to install the following packages:
+nodemon@3.1.11
+Ok to proceed? (y) y
+
+  Usage: nodemon [nodemon options] [script.js] [args]
+
+  See "nodemon --help" for more.
+
+PS D:\task-tracker> npm run dev
+npm error Missing script: "dev"
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be found in: C:\Users\keert\AppData\Local\npm-cache\_logs\2026-01-10T05_14_47_788Z-debug-0.log
+PS D:\task-tracker> cd task-tracker-frontend/backend
+PS D:\task-tracker\task-tracker-frontend\backend> npm run dev
+npm error Missing script: "dev"
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be found in: C:\Users\keert\AppData\Local\npm-cache\_logs\2026-01-10T05_15_12_471Z-debug-0.log
+PS D:\task-tracker\task-tracker-frontend\backend> npx nodemon server.js
+[nodemon] 3.1.11
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,cjs,json
+[nodemon] starting `node server.js`
+[dotenv@17.2.3] injecting env (2) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Server running on 5000
+MongoDB connected
+LOGIN BODY: { email: 'test@test.com', password: '123456' }
+USER FOUND: {
+  _id: new ObjectId('696125f14130a0a9c29085ca'),
+  email: 'test@test.com',
+  password: '$2b$10$gLMR/aVcIiPIv1yT5o85J.2r4wH9IZj524TvDm.zPRj.qBoZsS3zy',
+  __v: 0
+}
+CastError: Cast to ObjectId failed for value "<PASTE_TASK_ID>" (type string) at path "_id" for model "Task"
+    at SchemaObjectId.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schema\objectId.js:253:11)   
+    at SchemaType.applySetters (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1280:12)   
+    at SchemaType.castForQuery (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\schemaType.js:1706:17)   
+    at cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\cast.js:386:32)
+    at Query.cast (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:5025:12)
+    at Query._castConditions (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:2374:10)
+    at model.Query._deleteOne (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:3208:8)
+    at model.Query.exec (D:\task-tracker\task-tracker-frontend\backend\node_modules\mongoose\lib\query.js:4637:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async D:\task-tracker\task-tracker-frontend\backend\routes\tasks.js:34:3
