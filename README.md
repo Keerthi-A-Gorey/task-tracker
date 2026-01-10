@@ -1,4 +1,5 @@
-🚀 Task Tracker — Full Stack Web Application
+🚀 Task Tracker
+
 A full-stack task management web application with JWT-based authentication and a protected user dashboard. Built as part of a Frontend Developer Intern assignment to demonstrate frontend-backend integration, authentication, and scalable architecture.
 
 ✨ Features
@@ -57,17 +58,22 @@ Tasks (Protected)
 ⚙️ Setup Instructions
 Backend
 >>cd backend
+
 >>npm install
+
 >>npx nodemon server.js
 
 Create .env file:
 >>MONGO_URI=your_mongodb_connection_string
+
 >>JWT_SECRET=your_secret_key
 
 Frontend
 >>cd frontend
+
 >>npm install
->npm run dev
+
+>>npm run dev
 
 📦 Postman Collection
 All APIs were tested using Postman.
